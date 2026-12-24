@@ -1,0 +1,13 @@
+Нужно: JDK 17 и Forge MDK 1.20.1 (files.minecraftforge.net -> 1.20.1 -> Mdk).
+
+1. Распакуйте MDK в пустую папку.
+2. Удалите в нём папку src и замените build.gradle, settings.gradle, gradle.properties
+   и src файлами из этого архива.
+3. В консоли в этой папке:
+     gradlew runClient     - запустить игру с модом для проверки
+     gradlew build         - собрать jar (появится в build/libs)
+4. Jar положите в .minecraft/mods (Forge 1.20.1).
+
+Управление: ЛКМ - огонь/удар, R - перезарядка, H - осмотр.
+У ножа два осмотра, они чередуются.
+Оружие лежит в творческой вкладке "Оружие".
