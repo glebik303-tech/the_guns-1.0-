@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="weapons"
+version="1.0.0"
+displayName="Weapons"
+description="Revolver, Desert Eagle, AK-47, Butterfly Knife"
